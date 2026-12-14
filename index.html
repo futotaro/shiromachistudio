@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIROMACHI STUDIO 白町 · รับปริ้น 3D งานทั่วไปและงานสถาปัตย์</title>
+<meta name="description" content="รับปริ้น 3D สำหรับงานทั่วไปและงานสถาปัตย์ ส่งไฟล์หรือเล่าไอเดียมา พร้อมโมเดลบ้านสเกล 1:100 จากไฟล์แบบ">
+<meta property="og:title" content="SHIROMACHI STUDIO 白町">
+<meta property="og:description" content="3D printing for general and architectural work. Send a file or an idea; house models at 1:100 from your drawings.">
+<meta property="og:image" content="assets/img/shiromachi-banner.png">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anuphan.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/renders/arch-hero.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="SHIROMACHI STUDIO">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <span class="brand-word">SHIROMACHI</span>
+  </a>
+  <nav class="nav" aria-label="หลัก" data-i18n-aria="navLabel">
+    <a href="#services" data-i18n="navServices">บริการ</a>
+    <a href="#architect" data-i18n="navArch">งานสถาปัตย์</a>
+    <a href="#circuits" data-i18n="navWork">ผลงาน</a>
+    <a href="#made" data-i18n="navMade">วิธีทำ</a>
+  </nav>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true">TH</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-small" href="#order" data-i18n="navOrder">สั่งทำ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="wordmark" aria-hidden="true">SHIROMACHI</p>
+      <p class="studio caps">STUDIO · <span class="jp">白町</span></p>
+      <h1 data-i18n-html="heroTitle">รับปริ้น 3D<br><span class="nw">งานทั่วไป</span><wbr><span class="nw">และงานสถาปัตย์</span></h1>
+      <p class="lead" data-i18n-html="heroLead">มีไฟล์ 3D อยู่แล้วหรือมีแค่ไอเดีย ส่งมาได้เลย เราพิมพ์ให้ทั้งชิ้นงานทั่วไปและ<span class="nw">โมเดลสถาปัตย์</span> ชิ้นงานทุกชิ้นในหน้านี้ออกแบบและพิมพ์ในสตูดิโอ</p>
+      <div class="actions">
+        <a class="btn" href="#order" data-order="general" data-i18n="heroCta">ส่งไฟล์ขอราคา</a>
+        <a class="textlink" href="#services" data-i18n="heroSecondary">ดูบริการ</a>
+      </div>
+    </div>
+    <figure class="hero-piece">
+      <img id="hero-img" src="assets/renders/arch-hero.webp" width="1400" height="990" alt="โมเดลบ้านสเกล 1:100 ยกหลังคาขึ้นให้เห็นผนังและห้องข้างใน ตั้งอยู่บนแผ่นแบบตรงตำแหน่ง" data-i18n-alt="heroAlt">
+      <figcaption class="notes caps">
+        <span>HOUSE MODEL · 1 : 100</span>
+        <span data-i18n="heroFrame">ยกหลังคาออกได้</span>
+      </figcaption>
+    </figure>
+    <div class="ground" id="hero-town" aria-hidden="true"></div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-title">
+    <h2 id="svc-title" data-i18n="svcTitle">บริการ</h2>
+    <ol class="svc-list">
+      <li>
+        <p class="svc-num caps">01 · GENERAL PRINTS</p>
+        <h3 data-i18n="svc1t">งานปริ้นทั่วไป</h3>
+        <p data-i18n="svc1">มีไฟล์ 3D ส่งมาได้เลย ถ้ายังไม่มีไฟล์ เล่าไอเดีย ขนาด และจำนวนที่ต้องการมา เราดูงานแล้วตอบกลับพร้อมราคา</p>
+        <dl class="specs">
+          <div><dt data-i18n="archFiles">ไฟล์ที่รับ</dt><dd>STL · OBJ · 3MF</dd></div>
+          <div><dt data-i18n="svcQty">จำนวน</dt><dd data-i18n="svcQtyV">ชิ้นเดียวหรือหลายชิ้น</dd></div>
+        </dl>
+        <a class="btn" href="#order" data-order="general" data-i18n="svc1Cta">ส่งไฟล์ขอราคา</a>
+      </li>
+      <li>
+        <p class="svc-num caps">02 · ARCHITECTURAL MODELS</p>
+        <h3 data-i18n="svc2t">งานสถาปัตย์</h3>
+        <p data-i18n="svc2">โมเดลบ้านและอาคารจากไฟล์แบบ สำหรับสถาปนิก นักศึกษา และเจ้าของบ้าน พิมพ์สเกล 1:100 ยกหลังคาและแยกทีละชั้นได้ พร้อมแผ่นแบบ A3</p>
+        <dl class="specs">
+          <div><dt data-i18n="archFiles">ไฟล์ที่รับ</dt><dd>IFC · SketchUp · Revit · Rhino · DWG + PDF</dd></div>
+          <div><dt data-i18n="lmScale">มาตราส่วน</dt><dd>1 : 100</dd></div>
+        </dl>
+        <a class="btn btn-ghost" href="#architect" data-i18n="svc2Cta">ดูตัวอย่างงานสถาปัตย์</a>
+      </li>
+    </ol>
+    <p class="svc-more" data-i18n="svcMore">ด้านล่างเป็นผลงานที่สตูดิโอออกแบบและพิมพ์เอง ทั้งสนามแข่ง แลนด์มาร์ก แผนที่เมือง และโมเดลบ้าน สั่งทำได้ทุกชิ้น</p>
+  </section>
+
+  <section class="night" id="circuits" aria-labelledby="circuits-title">
+    <div class="night-inner">
+      <div class="circ-head">
+        <p class="eyebrow caps" data-i18n="workEyebrow">ผลงานของสตูดิโอ</p>
+        <h2 id="circuits-title" data-i18n="circTitle">ครบ 24 สนาม ฤดูกาล 2026</h2>
+        <p data-i18n="circLead">เส้นสนามมาจากข้อมูลจริงของแต่ละสนาม รอบ ๆ คือถนน อาคาร แหล่งน้ำ พื้นที่สีเขียว และความสูงของพื้นที่จริง ใส่กรอบ 4 × 6 นิ้ว ด้านล่างเป็นการ์ดข้อมูลกระดาษ</p>
+      </div>
+      <div class="circ-body">
+        <div class="picker" role="group" aria-label="เลือกสนาม" data-i18n-aria="pickLabel" id="picker"></div>
+        <div class="facts" aria-live="polite">
+          <p class="facts-title" id="c-title">ALBERT PARK CIRCUIT</p>
+          <dl class="card-rows">
+            <div><dt>LOCATION</dt><dd id="c-loc">AUSTRALIA - MELBOURNE</dd></div>
+            <div><dt>TURNS</dt><dd id="c-turns">14</dd></div>
+            <div><dt>OPENED</dt><dd id="c-opened">1953</dd></div>
+            <div><dt>LENGTH</dt><dd id="c-km">5.278 KM</dd></div>
+          </dl>
+          <p class="parts" data-i18n="circParts">แยกชิ้น: ฐานพร้อมอาคารและภูมิประเทศ · เส้นสนาม · แหล่งน้ำ · พื้นที่สีเขียว · การ์ดข้อมูล</p>
+          <a class="btn btn-light" href="#order" id="c-order" data-i18n="circCta">สั่งทำสนามนี้</a>
+        </div>
+        <figure class="stage">
+          <img id="c-img" src="assets/renders/albert-park-top.webp" width="840" height="1260" alt="">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="landmarks" id="landmarks" aria-labelledby="lm-title">
+    <div class="lm-copy">
+      <h2 id="lm-title" data-i18n="lmTitle">แลนด์มาร์กของโลก</h2>
+      <p class="lm-name caps" id="lm-name">COLOSSEUM · ROME</p>
+      <p id="lm-lead" aria-live="polite">ชิ้นแรกของซีรีส์ โคลอสเซียมสร้างจากขนาดจริง 189 × 156 เมตร ซุ้มโค้ง 80 ช่อง ฝั่งเหนือยังเห็นกำแพงสี่ชั้นเต็ม ฝั่งใต้เห็นวงในที่พังลงจริง วางบนฐานที่มีถนน ต้นไม้ และเนินเขารอบ ๆ</p>
+      <dl class="specs">
+        <div><dt data-i18n="lmBase">ฐาน</dt><dd>72 × 72 mm</dd></div>
+        <div><dt data-i18n="lmHeight">ความสูง</dt><dd id="lm-h">20 mm</dd></div>
+        <div><dt data-i18n="lmScale">มาตราส่วน</dt><dd id="lm-scale">1 : 3,333</dd></div>
+        <div><dt data-i18n="lmParts">ชิ้นส่วน</dt><dd data-i18n="lmPartsV">ตัวอาคารแยกชิ้น วางลงหลุมบนฐาน</dd></div>
+      </dl>
+      <a class="btn" href="#order" id="lm-order" data-i18n="lmCta">สั่งทำชิ้นนี้</a>
+    </div>
+    <figure class="lm-piece" id="lm-piece">
+      <img id="lm-img" src="assets/renders/colosseum-angle.webp" width="1400" height="948" loading="lazy" alt="ชิ้นงานโคลอสเซียมบนฐาน 72 มม. กำแพงสี่ชั้นด้านหลัง วงในที่พังด้านหน้า และพื้นที่สีเขียวรอบ ๆ">
+    </figure>
+    <div class="lm-picker" id="lm-picker" role="group" aria-label="เลือกแลนด์มาร์ก" data-i18n-aria="lmPick"></div>
+  </section>
+
+  <section class="city" id="city" aria-labelledby="city-title">
+    <div class="city-copy">
+      <h2 id="city-title" data-i18n="cityTitle">เมืองของคุณ</h2>
+      <p data-i18n="cityLead">บ้านเกิด เมืองที่เคยไปเที่ยว หรือย่านที่มีความหมาย บอกสถานที่มา เราขึ้นรูปจากข้อมูลจริงให้ในแบบเดียวกันทุกชิ้น ทั้งถนน อาคาร แหล่งน้ำ พื้นที่สีเขียว และเนินเขา</p>
+      <a class="btn" href="#order" data-order="city" data-i18n="cityCta">ขอทำแผนที่เมือง</a>
+    </div>
+    <div class="city-grid" id="city-grid" aria-hidden="true"></div>
+  </section>
+
+  <section class="arch" id="architect" aria-labelledby="arch-title">
+    <div class="arch-copy">
+      <h2 id="arch-title" data-i18n="archTitle">งานสถาปัตย์ แบบบ้านพิมพ์เป็นโมเดล</h2>
+      <p data-i18n="archLead">สำหรับสถาปนิกและเจ้าของบ้าน ส่งไฟล์แบบมา เราทำแผ่นแบบ A3 ที่มีแปลนทุกชั้นและรูปด้าน แล้วพิมพ์บ้านสเกล 1:100 วางลงบนแบบตรงตำแหน่ง ทั้งบ้านทั้งหลัง และแยกทีละชั้นให้เห็นห้องและเฟอร์นิเจอร์ข้างใน</p>
+      <dl class="specs">
+        <div><dt data-i18n="lmScale">มาตราส่วน</dt><dd>1 : 100</dd></div>
+        <div><dt data-i18n="archSheet">แผ่นแบบ</dt><dd data-i18n="archSheetV">A3 · แปลนทุกชั้น รูปด้าน กรอบชื่อแบบ</dd></div>
+        <div><dt data-i18n="archModels">โมเดล</dt><dd data-i18n="archModelsV">บ้านทั้งหลัง (ยกหลังคาได้) · แยกทีละชั้น</dd></div>
+        <div><dt data-i18n="archFiles">ไฟล์ที่รับ</dt><dd>IFC · SketchUp · Revit · Rhino · DWG + PDF</dd></div>
+      </dl>
+      <p class="arch-note" data-i18n="archNote">ไฟล์ 3D (IFC, OBJ, FBX) ทำได้เร็วที่สุด ถ้ามีแค่ DWG หรือ PDF เราขึ้นรูปให้ใหม่ทั้งหลัง</p>
+      <a class="btn" href="#order" data-order="architect" data-i18n="archCta">ส่งแบบมาให้ดู</a>
+    </div>
+    <figure class="arch-piece">
+      <img src="assets/renders/arch-sheet.webp" width="1600" height="778" loading="lazy" alt="แผ่นแบบ A3 มีโมเดลบ้านสามชุดวางอยู่: บ้านทั้งหลังมุมซ้ายบน ชั้น 1 พร้อมเฟอร์นิเจอร์วางบนแปลนชั้น 1 และชั้น 2 วางบนแปลนชั้น 2" data-i18n-alt="archAlt">
+    </figure>
+    <ul class="arch-views">
+      <li><figure><img src="assets/renders/arch-house.webp" width="900" height="650" loading="lazy" alt="" ><figcaption data-i18n="archV1">บ้านทั้งหลัง ยกหลังคาออกได้</figcaption></figure></li>
+      <li><figure><img src="assets/renders/arch-ground.webp" width="900" height="572" loading="lazy" alt=""><figcaption data-i18n="archV2">ชั้น 1 ตั้งบนแปลน เฟอร์นิเจอร์แยกชิ้น</figcaption></figure></li>
+      <li><figure><img src="assets/renders/arch-upper.webp" width="900" height="583" loading="lazy" alt=""><figcaption data-i18n="archV3">ชั้น 2 ห้องใต้หลังคากับช่องเปิดโล่ง</figcaption></figure></li>
+    </ul>
+    <p class="arch-credit" data-i18n="archCredit">ตัวอย่างจากไฟล์ IFC สาธิต FZK-Haus ของ Karlsruhe Institute of Technology (KIT) · เฟอร์นิเจอร์จัดวางเพื่อสาธิต</p>
+  </section>
+
+  <section class="made" id="made" aria-labelledby="made-title">
+    <h2 id="made-title" data-i18n="madeTitle">แต่ละชิ้นทำอย่างไร</h2>
+    <div class="made-body">
+      <figure class="made-piece">
+        <img src="assets/renders/suzuka-exploded.webp" width="1181" height="861" loading="lazy" alt="ภาพแยกชิ้นของสนามซูซูกะ: เส้นสนาม แหล่งน้ำ พื้นที่สีเขียว และการ์ดข้อมูลยกขึ้นเหนือหลุมบนฐาน" data-i18n-alt="madeAlt">
+      </figure>
+      <ol class="steps">
+        <li><h3 data-i18n="s1t">สถานที่</h3><p data-i18n="s1">เลือกสนาม แลนด์มาร์ก หรือพิกัดที่คุณต้องการ</p></li>
+        <li><h3 data-i18n="s2t">ข้อมูลจริง</h3><p data-i18n="s2">ถนน อาคาร แหล่งน้ำ และพื้นที่สีเขียวจาก OpenStreetMap ความสูงของพื้นที่จากข้อมูลภูมิประเทศ</p></li>
+        <li><h3 data-i18n="s3t">พิมพ์แยกชิ้น</h3><p data-i18n="s3">แต่ละสีพิมพ์เป็นชิ้นของตัวเอง แล้ววางลงหลุมบนฐานพอดี ไม่ต้องทาสี</p></li>
+        <li><h3 data-i18n="s4t">ใส่กรอบ</h3><p data-i18n="s4">ประกอบ ใส่การ์ดข้อมูล แล้วใส่กรอบพร้อมตั้งโชว์</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="order-head">
+      <h2 id="order-title" data-i18n="orderTitle">สั่งทำ</h2>
+      <p data-i18n="orderLead">ทักมาทางช่องทางที่สะดวก หรือกรอกแบบฟอร์มด้านล่าง ส่งไฟล์มาในแชตได้เลย แล้วเราจะตอบกลับพร้อมราคาและเวลาจัดส่ง</p>
+    </div>
+    <ul class="channels">
+      <li><a id="ch-line" href="#order-form">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5C8.8 5 3 9.7 3 15.5c0 3.4 2 6.4 5.1 8.3L7 28l5-2.8c1.3.3 2.6.5 4 .5 7.2 0 13-4.7 13-10.5S23.2 5 16 5Z"/><path d="M10.5 15.5h.01M16 15.5h.01M21.5 15.5h.01" stroke-width="3"/></svg>
+        <span class="ch-name">LINE</span><span class="ch-note" data-i18n="chLine">แชตสั่งทำ</span></a></li>
+      <li><a id="ch-fb" href="#order-form">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4C9.4 4 4 9 4 15.2c0 3.5 1.7 6.6 4.4 8.6V28l4-2.2c1.1.3 2.3.5 3.6.5 6.6 0 12-5 12-11.1S22.6 4 16 4Z"/><path d="m9 18 5-5 3 3 5-4-5 5-3-3Z"/></svg>
+        <span class="ch-name">Messenger</span><span class="ch-note" data-i18n="chFb">ทัก Facebook</span></a></li>
+      <li><a id="ch-ig" href="https://www.instagram.com/shiromachistudio/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="6.5"/><circle cx="16" cy="16" r="5.2"/><path d="M22 10h.01" stroke-width="3"/></svg>
+        <span class="ch-name">Instagram</span><span class="ch-note">@shiromachistudio</span></a></li>
+    </ul>
+
+    <form class="form" id="order-form" novalidate>
+      <fieldset class="kind">
+        <legend data-i18n="fKind">อยากได้ชิ้นแบบไหน</legend>
+        <label><input type="radio" name="kind" value="general" checked><span data-i18n="fKindGeneral">งานปริ้นทั่วไป</span></label>
+        <label><input type="radio" name="kind" value="architect"><span data-i18n="fKindArch">งานสถาปัตย์</span></label>
+        <label><input type="radio" name="kind" value="circuit"><span data-i18n="fKindCircuit">สนามแข่ง</span></label>
+        <label><input type="radio" name="kind" value="landmark"><span data-i18n="fKindLandmark">แลนด์มาร์ก</span></label>
+        <label><input type="radio" name="kind" value="city"><span data-i18n="fKindCity">แผนที่เมือง</span></label>
+      </fieldset>
+      <div class="field" id="f-item-wrap">
+        <label for="f-item" data-i18n="fItem">ชิ้นงาน</label>
+        <select id="f-item" name="item"></select>
+      </div>
+      <div class="field" id="f-place-wrap" hidden>
+        <label for="f-place" data-i18n="fPlace">สถานที่ (ชื่อ ที่อยู่ หรือลิงก์แผนที่)</label>
+        <input id="f-place" name="place" type="text" autocomplete="off">
+        <p class="err" id="e-place" hidden data-i18n="ePlace">บอกสถานที่ที่อยากได้ด้วย</p>
+      </div>
+      <div class="field">
+        <label for="f-name" data-i18n="fName">ชื่อ</label>
+        <input id="f-name" name="name" type="text" autocomplete="name">
+        <p class="err" id="e-name" hidden data-i18n="eName">กรอกชื่อเพื่อให้เราเรียกถูก</p>
+      </div>
+      <div class="field">
+        <label for="f-contact" data-i18n="fContact">ช่องทางติดต่อกลับ (LINE ID เบอร์โทร หรืออีเมล)</label>
+        <input id="f-contact" name="contact" type="text" autocomplete="email">
+        <p class="err" id="e-contact" hidden data-i18n="eContact">บอกช่องทางที่เราจะติดต่อกลับได้</p>
+      </div>
+      <div class="field">
+        <label for="f-note" data-i18n="fNote">รายละเอียดเพิ่มเติม (ไม่บังคับ)</label>
+        <textarea id="f-note" name="note" rows="3"></textarea>
+      </div>
+      <div class="submit-row">
+        <button class="btn" type="submit" id="f-submit" data-i18n="fSubmit">เตรียมข้อความสั่งทำ</button>
+      </div>
+      <div class="result" id="f-result" hidden tabindex="-1">
+        <p class="result-title" data-i18n="rTitle">ข้อความพร้อมแล้ว ส่งทางไหนก็ได้</p>
+        <pre id="f-message"></pre>
+        <div class="result-actions">
+          <a class="btn" id="r-line" href="#" target="_blank" rel="noopener" data-i18n="rLine">ส่งทาง LINE</a>
+          <button class="btn btn-ghost" type="button" id="r-copy" data-i18n="rCopy">คัดลอกข้อความ</button>
+          <a class="textlink" id="r-mail" href="#" data-i18n="rMail">ส่งอีเมล</a>
+        </div>
+        <p class="copied" id="r-copied" hidden data-i18n="rCopied">คัดลอกแล้ว วางในแชตได้เลย</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <div><p class="brand-word">SHIROMACHI</p><p class="caps"><span class="jp">白町</span> · GENERAL PRINTS · ARCHITECTURAL MODELS</p></div>
+  </div>
+  <div class="credits">
+    <p data-i18n-html="credMap">ข้อมูลแผนที่ © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></p>
+    <p data-i18n="credTerrain">ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)</p>
+    <p>© 2026 SHIROMACHI STUDIO</p>
+  </div>
+</footer>
+
+<svg class="line" id="line" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="night-clip"><rect id="night-rect" x="0" y="0" width="0" height="0"/></clipPath>
+    <mask id="day-mask" maskUnits="userSpaceOnUse"><rect id="day-all" x="0" y="0" width="100%" height="100%" fill="#fff"/><rect id="night-hole" x="0" y="0" width="0" height="0" fill="#000"/></mask>
+  </defs>
+  <path class="ln ln-day" id="ln-day" mask="url(#day-mask)"/>
+  <path class="ln ln-night" id="ln-night" clip-path="url(#night-clip)"/>
+  <path class="ln ln-loop" id="ln-loop"/>
+  <circle class="ln-dot" id="ln-dot" r="7"/>
+</svg>
+
+<script src="assets/data.js"></script>
+<script src="assets/build.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
