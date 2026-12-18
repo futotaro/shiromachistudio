@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประเมินราคาจากไฟล์ · SHIROMACHI STUDIO 白町</title>
+<meta name="description" content="รับปริ้น 3D สำหรับงานทั่วไปและงานสถาปัตย์ ส่งไฟล์หรือเล่าไอเดียมา พร้อมโมเดลบ้านสเกล 1:100 จากไฟล์แบบ">
+<meta property="og:title" content="SHIROMACHI STUDIO 白町">
+<meta property="og:description" content="3D printing for general and architectural work. Send a file or an idea; house models at 1:100 from your drawings.">
+<meta property="og:image" content="assets/img/shiromachi-banner.png">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anuphan.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="quote">
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="SHIROMACHI STUDIO">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <span class="brand-word">SHIROMACHI</span>
+  </a>
+  <nav class="nav" aria-label="หลัก" data-i18n-aria="navLabel">
+    <a href="quote.html" data-i18n="navQuote" aria-current="page">ประเมินราคา</a>
+    <a href="architecture.html" data-i18n="navArch">งานสถาปัตย์</a>
+    <a href="work.html" data-i18n="navWork">ผลงาน</a>
+  </nav>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true">TH</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-small" href="order.html" data-i18n="navOrder">สั่งทำ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="quote-head">
+      <h1 class="h2" id="quote-title" data-q="title">ประเมินราคาจากไฟล์</h1>
+      <p data-q="lead">อัปไฟล์ STL, OBJ หรือ 3MF แล้วดูขนาด น้ำหนัก และราคาประเมินได้ทันที</p>
+      <p class="quote-privacy" data-q="privacy">ไฟล์ไม่ถูกส่งไปไหน คำนวณในเครื่องของคุณเท่านั้น</p>
+      <dl class="specs">
+        <div><dt data-i18n="archFiles">ไฟล์ที่รับ</dt><dd>STL · OBJ · 3MF</dd></div>
+        <div><dt data-q="material">วัสดุ</dt><dd>PLA · PETG</dd></div>
+        <div><dt data-i18n="svcQty">จำนวน</dt><dd data-i18n="svcQtyV">ชิ้นเดียวหรือหลายชิ้น</dd></div>
+      </dl>
+      <p class="quote-nofile"><span data-i18n="noFile">ยังไม่มีไฟล์?</span> <a class="textlink" href="order.html?kind=general" data-i18n="noFileCta">เล่าไอเดียมาในฟอร์มสั่งทำ</a></p>
+    </div>
+    <div class="quote-body">
+      <label class="drop" id="q-drop">
+        <input type="file" id="q-file" accept=".stl,.obj,.3mf" multiple>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 21V6M10 12l6-6 6 6M6 21v5h20v-5"/></svg>
+        <span class="drop-title" id="q-drop-title">ลากไฟล์มาวาง หรือกดเพื่อเลือกไฟล์</span>
+        <span class="drop-note">STL · OBJ · 3MF</span>
+      </label>
+      <p class="err" id="q-err" hidden role="alert"></p>
+      <ul class="q-list" id="q-list" aria-live="polite"></ul>
+      <fieldset class="kind">
+        <legend data-q="material">วัสดุ</legend>
+        <label><input type="radio" name="q-mat" value="PLA" checked><span data-q="matPLA">PLA</span></label>
+        <label><input type="radio" name="q-mat" value="PETG"><span data-q="matPETG">PETG</span></label>
+      </fieldset>
+      <fieldset class="kind">
+        <legend data-q="infill">ความแข็งแรง</legend>
+        <label><input type="radio" name="q-infill" value="0.2" checked><span data-q="inf20">ปกติ 20%</span></label>
+        <label><input type="radio" name="q-infill" value="0.5"><span data-q="inf50">แข็งแรง 50%</span></label>
+        <label><input type="radio" name="q-infill" value="1"><span data-q="inf100">ตัน 100%</span></label>
+      </fieldset>
+      <div class="q-total" id="q-total" hidden>
+        <p class="q-sub" id="q-sub"></p>
+        <p class="q-min" id="q-min" hidden></p>
+        <p class="q-sum"><span data-q="total">ราคาประเมิน</span> <strong id="q-sum"></strong></p>
+        <p class="q-note" id="q-note"></p>
+        <button class="btn" type="button" id="q-order" data-q="order">สั่งพิมพ์ตามนี้</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <div><p class="brand-word">SHIROMACHI</p><p class="caps"><span class="jp">白町</span> · GENERAL PRINTS · ARCHITECTURAL MODELS</p></div>
+  </div>
+  <div class="credits">
+    <p data-i18n-html="credMap">ข้อมูลแผนที่ © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></p>
+    <p data-i18n="credTerrain">ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)</p>
+    <p><a class="textlink" href="terms.html" data-i18n="navTerms">เงื่อนไขการรับงาน</a></p>
+    <p>© 2026 SHIROMACHI STUDIO</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="assets/quote.js"></script>
+</body>
+</html>

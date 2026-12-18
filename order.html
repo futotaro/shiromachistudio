@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สั่งทำ · SHIROMACHI STUDIO 白町</title>
+<meta name="description" content="รับปริ้น 3D สำหรับงานทั่วไปและงานสถาปัตย์ ส่งไฟล์หรือเล่าไอเดียมา พร้อมโมเดลบ้านสเกล 1:100 จากไฟล์แบบ">
+<meta property="og:title" content="SHIROMACHI STUDIO 白町">
+<meta property="og:description" content="3D printing for general and architectural work. Send a file or an idea; house models at 1:100 from your drawings.">
+<meta property="og:image" content="assets/img/shiromachi-banner.png">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anuphan.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="order">
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="SHIROMACHI STUDIO">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <span class="brand-word">SHIROMACHI</span>
+  </a>
+  <nav class="nav" aria-label="หลัก" data-i18n-aria="navLabel">
+    <a href="quote.html" data-i18n="navQuote">ประเมินราคา</a>
+    <a href="architecture.html" data-i18n="navArch">งานสถาปัตย์</a>
+    <a href="work.html" data-i18n="navWork">ผลงาน</a>
+  </nav>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true">TH</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-small" href="order.html" data-i18n="navOrder" aria-current="page">สั่งทำ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="order-head">
+      <h1 class="h2" id="order-title" data-i18n="orderTitle">สั่งทำ</h1>
+      <p class="q-from" id="q-from" hidden data-i18n="fromQuote"></p>
+      <p data-i18n="orderLead">ทักมาทางช่องทางที่สะดวก หรือกรอกแบบฟอร์มด้านล่าง ส่งไฟล์มาในแชตได้เลย แล้วเราจะตอบกลับพร้อมราคาและเวลาจัดส่ง</p>
+    </div>
+    <ul class="channels">
+      <li><a id="ch-line" href="#order-form">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5C8.8 5 3 9.7 3 15.5c0 3.4 2 6.4 5.1 8.3L7 28l5-2.8c1.3.3 2.6.5 4 .5 7.2 0 13-4.7 13-10.5S23.2 5 16 5Z"/><path d="M10.5 15.5h.01M16 15.5h.01M21.5 15.5h.01" stroke-width="3"/></svg>
+        <span class="ch-name">LINE</span><span class="ch-note" data-i18n="chLine">แชตสั่งทำ</span></a></li>
+      <li><a id="ch-fb" href="#order-form">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4C9.4 4 4 9 4 15.2c0 3.5 1.7 6.6 4.4 8.6V28l4-2.2c1.1.3 2.3.5 3.6.5 6.6 0 12-5 12-11.1S22.6 4 16 4Z"/><path d="m9 18 5-5 3 3 5-4-5 5-3-3Z"/></svg>
+        <span class="ch-name">Messenger</span><span class="ch-note" data-i18n="chFb">ทัก Facebook</span></a></li>
+      <li><a id="ch-ig" href="https://www.instagram.com/shiromachistudio/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="6.5"/><circle cx="16" cy="16" r="5.2"/><path d="M22 10h.01" stroke-width="3"/></svg>
+        <span class="ch-name">Instagram</span><span class="ch-note">@shiromachistudio</span></a></li>
+    </ul>
+
+    <form class="form" id="order-form" novalidate>
+      <fieldset class="kind">
+        <legend data-i18n="fKind">อยากได้ชิ้นแบบไหน</legend>
+        <label><input type="radio" name="kind" value="general" checked><span data-i18n="fKindGeneral">งานปริ้นทั่วไป</span></label>
+        <label><input type="radio" name="kind" value="architect"><span data-i18n="fKindArch">งานสถาปัตย์</span></label>
+        <label><input type="radio" name="kind" value="circuit"><span data-i18n="fKindCircuit">สนามแข่ง</span></label>
+        <label><input type="radio" name="kind" value="landmark"><span data-i18n="fKindLandmark">แลนด์มาร์ก</span></label>
+        <label><input type="radio" name="kind" value="city"><span data-i18n="fKindCity">แผนที่เมือง</span></label>
+      </fieldset>
+      <div class="field" id="f-item-wrap">
+        <label for="f-item" data-i18n="fItem">ชิ้นงาน</label>
+        <select id="f-item" name="item"></select>
+      </div>
+      <div class="field" id="f-place-wrap" hidden>
+        <label for="f-place" data-i18n="fPlace">สถานที่ (ชื่อ ที่อยู่ หรือลิงก์แผนที่)</label>
+        <input id="f-place" name="place" type="text" autocomplete="off">
+        <p class="err" id="e-place" hidden data-i18n="ePlace">บอกสถานที่ที่อยากได้ด้วย</p>
+      </div>
+      <div class="field">
+        <label for="f-name" data-i18n="fName">ชื่อ</label>
+        <input id="f-name" name="name" type="text" autocomplete="name">
+        <p class="err" id="e-name" hidden data-i18n="eName">กรอกชื่อเพื่อให้เราเรียกถูก</p>
+      </div>
+      <div class="field">
+        <label for="f-contact" data-i18n="fContact">ช่องทางติดต่อกลับ (LINE ID เบอร์โทร หรืออีเมล)</label>
+        <input id="f-contact" name="contact" type="text" autocomplete="email">
+        <p class="err" id="e-contact" hidden data-i18n="eContact">บอกช่องทางที่เราจะติดต่อกลับได้</p>
+      </div>
+      <div class="field">
+        <label for="f-note" data-i18n="fNote">รายละเอียดเพิ่มเติม (ไม่บังคับ)</label>
+        <textarea id="f-note" name="note" rows="3"></textarea>
+      </div>
+      <div class="submit-row">
+        <button class="btn" type="submit" id="f-submit" data-i18n="fSubmit">เตรียมข้อความสั่งทำ</button>
+      </div>
+      <div class="result" id="f-result" hidden tabindex="-1">
+        <p class="result-title" data-i18n="rTitle">ข้อความพร้อมแล้ว ส่งทางไหนก็ได้</p>
+        <pre id="f-message"></pre>
+        <div class="result-actions">
+          <a class="btn" id="r-line" href="#" target="_blank" rel="noopener" data-i18n="rLine">ส่งทาง LINE</a>
+          <button class="btn btn-ghost" type="button" id="r-copy" data-i18n="rCopy">คัดลอกข้อความ</button>
+          <a class="textlink" id="r-mail" href="#" data-i18n="rMail">ส่งอีเมล</a>
+        </div>
+        <p class="copied" id="r-copied" hidden data-i18n="rCopied">คัดลอกแล้ว วางในแชตได้เลย</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <div><p class="brand-word">SHIROMACHI</p><p class="caps"><span class="jp">白町</span> · GENERAL PRINTS · ARCHITECTURAL MODELS</p></div>
+  </div>
+  <div class="credits">
+    <p data-i18n-html="credMap">ข้อมูลแผนที่ © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></p>
+    <p data-i18n="credTerrain">ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)</p>
+    <p><a class="textlink" href="terms.html" data-i18n="navTerms">เงื่อนไขการรับงาน</a></p>
+    <p>© 2026 SHIROMACHI STUDIO</p>
+  </div>
+</footer>
+
+<svg class="line" id="line" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="night-clip"><rect id="night-rect" x="0" y="0" width="0" height="0"/></clipPath>
+    <mask id="day-mask" maskUnits="userSpaceOnUse"><rect id="day-all" x="0" y="0" width="100%" height="100%" fill="#fff"/><rect id="night-hole" x="0" y="0" width="0" height="0" fill="#000"/></mask>
+  </defs>
+  <path class="ln ln-day" id="ln-day" mask="url(#day-mask)"/>
+  <path class="ln ln-night" id="ln-night" clip-path="url(#night-clip)"/>
+  <path class="ln ln-loop" id="ln-loop"/>
+  <circle class="ln-dot" id="ln-dot" r="7"/>
+</svg>
+
+<script src="assets/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

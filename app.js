@@ -4,8 +4,8 @@
 
   /* ---- fill these in (empty = that channel falls back to the order form) ---- */
   const CONFIG = {
-    lineOA: '',            // LINE Official Account id, e.g. '@yourshop'
-    facebookPage: '',      // Facebook page username for m.me links, e.g. 'yourpage'
+    lineOA: '@547gogyp',    // LINE Official Account id, e.g. '@yourshop'
+    facebookPage: '61597782531693', // Facebook page username or numeric page id, for m.me links
     marketplaceUrl: '',    // full URL of the marketplace store
     email: ''              // order email address
   };
@@ -18,13 +18,21 @@
   /* ================= i18n ================= */
   const T = {
     th: {
-      skip: 'ข้ามไปเนื้อหา', navLabel: 'หลัก', navServices: 'บริการ', navWork: 'ผลงาน', navCircuits: 'สนามแข่ง', navLandmarks: 'แลนด์มาร์ก', navCity: 'เมืองของคุณ', navMade: 'วิธีทำ', navOrder: 'สั่งทำ',
+      skip: 'ข้ามไปเนื้อหา', navLabel: 'หลัก', navServices: 'บริการ', navQuote: 'ประเมินราคา', navTerms: 'เงื่อนไขการรับงาน', title_terms: 'เงื่อนไขการรับงาน · SHIROMACHI STUDIO 白町',
+      title_home: 'SHIROMACHI STUDIO 白町 · รับปริ้น 3D งานทั่วไปและงานสถาปัตย์', title_quote: 'ประเมินราคาจากไฟล์ · SHIROMACHI STUDIO 白町',
+      title_arch: 'งานสถาปัตย์ · SHIROMACHI STUDIO 白町', title_work: 'ผลงาน · SHIROMACHI STUDIO 白町', title_order: 'สั่งทำ · SHIROMACHI STUDIO 白町',
+      doorsTitle: 'เริ่มจากตรงไหนดี', doorGo: 'ไปที่หน้านี้',
+      d1t: 'ประเมินราคาจากไฟล์', d1: 'อัปไฟล์ STL, OBJ หรือ 3MF แล้วรู้ขนาด น้ำหนัก และราคาประเมินทันที',
+      d2t: 'งานสถาปัตย์', d2: 'โมเดลบ้านสเกล 1:100 จากไฟล์แบบ ยกหลังคาและแยกทีละชั้นได้ พร้อมแผ่นแบบ A3',
+      d3t: 'ผลงานของสตูดิโอ', d3: 'สนามแข่ง แลนด์มาร์ก และแผนที่เมือง ขึ้นรูปจากข้อมูลจริง สั่งทำได้ทุกชิ้น',
+      helloTitle: 'มีงานอยากให้พิมพ์?', helloLead: 'ทักมาคุยได้ทาง Instagram หรือ Facebook หรือกรอกฟอร์มสั่งทำ แล้วเราจะตอบกลับพร้อมราคา', helloCta: 'ติดต่อ / สั่งทำ',
+      noFile: 'ยังไม่มีไฟล์?', noFileCta: 'เล่าไอเดียมาในฟอร์มสั่งทำ', madeCta: 'สั่งทำชิ้นงาน', fromQuote: 'ใส่รายละเอียดจากหน้าประเมินราคาให้แล้ว กรอกชื่อกับช่องทางติดต่อ แล้วส่งไฟล์มาในแชตได้เลย', navWork: 'ผลงาน', navCircuits: 'สนามแข่ง', navLandmarks: 'แลนด์มาร์ก', navCity: 'เมืองของคุณ', navMade: 'วิธีทำ', navOrder: 'สั่งทำ',
       heroTitle: 'รับปริ้น 3D<br><span class="nw">งานทั่วไป</span><wbr><span class="nw">และงานสถาปัตย์</span>',
-      heroLead: 'มีไฟล์ 3D อยู่แล้วหรือมีแค่ไอเดีย ส่งมาได้เลย เราพิมพ์ให้ทั้งชิ้นงานทั่วไปและ<span class="nw">โมเดลสถาปัตย์</span> ชิ้นงานทุกชิ้นในหน้านี้ออกแบบและพิมพ์ในสตูดิโอ',
-      heroCta: 'ส่งไฟล์ขอราคา', heroSecondary: 'ดูบริการ',
+      heroLead: 'มีไฟล์ 3D อยู่แล้วหรือมีแค่ไอเดีย ส่งมาได้เลย เราพิมพ์ให้ทั้งชิ้นงานทั่วไปและ<span class="nw">โมเดลสถาปัตย์</span> ชิ้นงานทุกชิ้นในเว็บนี้ออกแบบและพิมพ์ในสตูดิโอ',
+      heroCta: 'ประเมินราคาจากไฟล์', heroSecondary: 'ดูผลงาน',
       svcTitle: 'บริการ', svc1t: 'งานปริ้นทั่วไป',
       svc1: 'มีไฟล์ 3D ส่งมาได้เลย ถ้ายังไม่มีไฟล์ เล่าไอเดีย ขนาด และจำนวนที่ต้องการมา เราดูงานแล้วตอบกลับพร้อมราคา',
-      svcQty: 'จำนวน', svcQtyV: 'ชิ้นเดียวหรือหลายชิ้น', svc1Cta: 'ส่งไฟล์ขอราคา',
+      svcQty: 'จำนวน', svcQtyV: 'ชิ้นเดียวหรือหลายชิ้น', svc1Cta: 'ประเมินราคาจากไฟล์',
       svc2t: 'งานสถาปัตย์',
       svc2: 'โมเดลบ้านและอาคารจากไฟล์แบบ สำหรับสถาปนิก นักศึกษา และเจ้าของบ้าน พิมพ์สเกล 1:100 ยกหลังคาและแยกทีละชั้นได้ พร้อมแผ่นแบบ A3',
       svc2Cta: 'ดูตัวอย่างงานสถาปัตย์',
@@ -45,7 +53,7 @@
       cityLead: 'บ้านเกิด เมืองที่เคยไปเที่ยว หรือย่านที่มีความหมาย บอกสถานที่มา เราขึ้นรูปจากข้อมูลจริงให้ในแบบเดียวกันทุกชิ้น ทั้งถนน อาคาร แหล่งน้ำ พื้นที่สีเขียว และเนินเขา',
       cityCta: 'ขอทำแผนที่เมือง',
       navArch: 'งานสถาปัตย์',
-      archTitle: 'งานสถาปัตย์ แบบบ้านพิมพ์เป็นโมเดล',
+      archTitle: 'งานสถาปัตย์',
       archLead: 'สำหรับสถาปนิกและเจ้าของบ้าน ส่งไฟล์แบบมา เราทำแผ่นแบบ A3 ที่มีแปลนทุกชั้นและรูปด้าน แล้วพิมพ์บ้านสเกล 1:100 วางลงบนแบบตรงตำแหน่ง ทั้งบ้านทั้งหลัง และแยกทีละชั้นให้เห็นห้องและเฟอร์นิเจอร์ข้างใน',
       archSheet: 'แผ่นแบบ', archSheetV: 'A3 · แปลนทุกชั้น รูปด้าน กรอบชื่อแบบ',
       archModels: 'โมเดล', archModelsV: 'บ้านทั้งหลัง (ยกหลังคาได้) · แยกทีละชั้น',
@@ -72,13 +80,21 @@
       credTerrain: 'ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)'
     },
     en: {
-      skip: 'Skip to content', navLabel: 'Main', navServices: 'Services', navWork: 'Work', navCircuits: 'Circuits', navLandmarks: 'Landmarks', navCity: 'Your city', navMade: 'How it’s made', navOrder: 'Order',
+      skip: 'Skip to content', navLabel: 'Main', navServices: 'Services', navQuote: 'Get a quote', navTerms: 'Terms of service', title_terms: 'Terms of service · SHIROMACHI STUDIO 白町',
+      title_home: 'SHIROMACHI STUDIO 白町 · 3D printing for general and architectural work', title_quote: 'Instant quote · SHIROMACHI STUDIO 白町',
+      title_arch: 'Architectural models · SHIROMACHI STUDIO 白町', title_work: 'Work · SHIROMACHI STUDIO 白町', title_order: 'Order · SHIROMACHI STUDIO 白町',
+      doorsTitle: 'Where to start', doorGo: 'Go to page',
+      d1t: 'Instant quote from your file', d1: 'Add an STL, OBJ or 3MF file and see its size, weight and an estimated price right away.',
+      d2t: 'Architectural models', d2: 'House models at 1:100 from your drawings, roof and floors lift off, with an A3 drawing sheet.',
+      d3t: 'Studio work', d3: 'Circuits, landmarks and city maps modelled from real data. Every piece can be ordered.',
+      helloTitle: 'Something to print?', helloLead: 'Message us on Instagram or Facebook, or fill in the order form, and we will reply with a price.', helloCta: 'Contact / order',
+      noFile: 'No file yet?', noFileCta: 'Tell us the idea in the order form', madeCta: 'Order a piece', fromQuote: 'Your quote details are filled in. Add your name and contact, then send us the files in chat.', navWork: 'Work', navCircuits: 'Circuits', navLandmarks: 'Landmarks', navCity: 'Your city', navMade: 'How it’s made', navOrder: 'Order',
       heroTitle: '3D printing,<br>general &amp; architectural',
-      heroLead: 'Have a 3D file, or only an idea? Send it over. We print general pieces and architectural models alike. Every piece on this page was designed and printed in the studio.',
-      heroCta: 'Send a file for a quote', heroSecondary: 'See services',
+      heroLead: 'Have a 3D file, or only an idea? Send it over. We print general pieces and architectural models alike. Every piece on this site was designed and printed in the studio.',
+      heroCta: 'Get a quote from your file', heroSecondary: 'See our work',
       svcTitle: 'Services', svc1t: 'General prints',
       svc1: 'Send your 3D file. No file yet? Tell us the idea, the size and how many you need, and we will reply with a price.',
-      svcQty: 'Quantity', svcQtyV: 'One piece or many', svc1Cta: 'Send a file for a quote',
+      svcQty: 'Quantity', svcQtyV: 'One piece or many', svc1Cta: 'Get a quote from your file',
       svc2t: 'Architectural models',
       svc2: 'House and building models from your drawings, for architects, students and homeowners. Printed at 1:100, roof and floors lift off, with an A3 drawing sheet.',
       svc2Cta: 'See architectural work',
@@ -99,7 +115,7 @@
       cityLead: 'Your hometown, a city you travelled to, a neighbourhood that matters. Tell us the place and we model it from real data, the same way as every piece: streets, buildings, water, green and hills.',
       cityCta: 'Request a city map',
       navArch: 'Architecture',
-      archTitle: 'Architectural models: your design, printed',
+      archTitle: 'Architectural models',
       archLead: 'For architects and homeowners. Send us the drawings and we make an A3 sheet with every floor plan and an elevation, then print the house at 1:100 to stand right on it: the whole house, plus each floor on its own plan so the rooms and furniture inside show.',
       archSheet: 'Sheet', archSheetV: 'A3 · every floor plan, elevation, title block',
       archModels: 'Models', archModelsV: 'Whole house (roof lifts off) · floor by floor',
@@ -126,6 +142,7 @@
       credTerrain: 'Elevation data: Terrain Tiles (Mapzen / AWS Open Data)'
     }
   };
+  const PAGE = document.body.dataset.page || 'home';
   let lang = localStorage.getItem('shiro-lang') || ((navigator.language || '').toLowerCase().startsWith('th') ? 'th' : 'en');
   const t = k => (T[lang] && T[lang][k]) || T.th[k] || k;
 
@@ -137,9 +154,10 @@
     $$('[data-i18n-alt]').forEach(el => { el.alt = t(el.dataset.i18nAlt); });
     $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
-    document.title = l === 'th' ? 'SHIROMACHI STUDIO 白町 · รับปริ้น 3D งานทั่วไปและงานสถาปัตย์' : 'SHIROMACHI STUDIO 白町 · 3D printing for general and architectural work';
-    setChannels(); fillItems(); setStage(current, false); setLandmark(lmCur, false);
-    if (!$('#f-result').hidden) buildMessage();
+    document.title = t('title_' + PAGE);
+    if (form) { setChannels(); fillItems(); if (!$('#f-result').hidden) buildMessage(); }
+    if (picker) setStage(current, false);
+    if (lmPicker) setLandmark(lmCur, false);
     schedule();
   }
 
@@ -165,7 +183,7 @@
   const lmRatio = s => '1 : ' + Math.round(1000 / s).toLocaleString('en-US');
   let lmCur = 0;
   const lmPicker = $('#lm-picker');
-  LANDMARKS.forEach((l, i) => {
+  if (lmPicker) LANDMARKS.forEach((l, i) => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'lm-pick'; b.dataset.i = i;
     b.innerHTML = `<img src="assets/renders/${l.img}-angle.webp" width="${l.w}" height="${l.h}" loading="lazy" alt=""><span></span>`;
@@ -218,7 +236,7 @@
       img.width = bd[0]; img.height = bd[1]; img.src = still; img.dataset.still = still; schedule();
     });
   }
-  if (!reduceMotion && 'IntersectionObserver' in window) {
+  if (lmPicker && !reduceMotion && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(es => {
       if (!es.some(e => e.isIntersecting) || lmSeen) return;
       lmSeen = true; io.disconnect();
@@ -226,13 +244,20 @@
     }, { threshold: 0.45 });
     io.observe($('#lm-piece'));
   }
-  $('#lm-piece').addEventListener('click', () => { if (!reduceMotion && BUILD[LANDMARKS[lmCur].img]) lmBuild(lmCur); });
-  $('#lm-order').addEventListener('click', () => preset('landmark', LANDMARKS[lmCur].id));
+  // order buttons: same page -> preset the form; other pages -> open the order page with the choice in the URL
+  function goOrder(e, kind, item) {
+    if (form) { preset(kind, item); return; }
+    e.preventDefault(); location.href = `order.html?kind=${kind}${item ? '&item=' + encodeURIComponent(item) : ''}`;
+  }
+  if (lmPicker) {
+    $('#lm-piece').addEventListener('click', () => { if (!reduceMotion && BUILD[LANDMARKS[lmCur].img]) lmBuild(lmCur); });
+    $('#lm-order').addEventListener('click', e => goOrder(e, 'landmark', LANDMARKS[lmCur].id));
+  }
 
   /* ================= circuits ================= */
   let current = CIRCUITS.findIndex(c => c.id === 'albert-park'); if (current < 0) current = 0;
   const picker = $('#picker');
-  CIRCUITS.forEach((c, i) => {
+  if (picker) CIRCUITS.forEach((c, i) => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'pick'; b.dataset.i = i;
     const pad = 60;
@@ -260,8 +285,9 @@
       } else { img.src = c.top; }
     } else if (animate) schedule(true);
   }
-  $('#c-order').addEventListener('click', () => preset('circuit', CIRCUITS[current].id));
+  if (picker) $('#c-order').addEventListener('click', e => goOrder(e, 'circuit', CIRCUITS[current].id));
   $$('[data-order]').forEach(a => a.addEventListener('click', () => {
+    if (!form) return;                                  // other pages: the link's own href carries the choice
     const [k, v] = a.dataset.order.split(':'); preset(k, v);
   }));
 
@@ -288,14 +314,14 @@
     fillItems(); if (item) $('#f-item').value = item;
     schedule();
   }
-  form.addEventListener('change', e => { if (e.target.name === 'kind') { fillItems(); schedule(); } });
+  if (form) form.addEventListener('change', e => { if (e.target.name === 'kind') { fillItems(); schedule(); } });
   function setChannels() {
     const set = (id, url) => {
       const a = $(id); const note = $('.ch-note', a);
       if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.classList.remove('soon'); }
       else { a.href = '#order-form'; a.removeAttribute('target'); a.classList.add('soon'); note.textContent = t('chToForm'); }
     };
-    set('#ch-line', CONFIG.lineOA ? `https://line.me/R/ti/p/${encodeURIComponent(CONFIG.lineOA)}` : '');
+    set('#ch-line', CONFIG.lineOA ? `https://line.me/R/ti/p/${CONFIG.lineOA.replace(/[^@\w.-]/g, '')}` : '');
     set('#ch-fb', CONFIG.facebookPage ? `https://m.me/${encodeURIComponent(CONFIG.facebookPage)}` : '');
   }
   function fieldOk(id, ok) {
@@ -316,11 +342,11 @@
     message = lines.join('\n');
     $('#f-message').textContent = message;
     const rl = $('#r-line'), rm = $('#r-mail');
-    rl.hidden = !CONFIG.lineOA; if (CONFIG.lineOA) rl.href = `https://line.me/R/oaMessage/${encodeURIComponent(CONFIG.lineOA)}/?${encodeURIComponent(message)}`;
+    rl.hidden = !CONFIG.lineOA; if (CONFIG.lineOA) rl.href = `https://line.me/R/oaMessage/${CONFIG.lineOA.replace(/[^@\w.-]/g, '')}/?${encodeURIComponent(message)}`;
     rm.hidden = !CONFIG.email; if (CONFIG.email) rm.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('SHIROMACHI order')}&body=${encodeURIComponent(message)}`;
     $('#r-copy').classList.toggle('btn-ghost', !!CONFIG.lineOA);
   }
-  form.addEventListener('submit', e => {
+  if (form) form.addEventListener('submit', e => {
     e.preventDefault();
     const k = kindVal();
     const okPlace = !FREE.includes(k) ? fieldOk('place', true) : fieldOk('place', $('#f-place').value.trim().length > 1);
@@ -334,8 +360,8 @@
     r.focus({ preventScroll: true }); r.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
     schedule();
   });
-  ['place', 'name', 'contact'].forEach(id => $('#f-' + id).addEventListener('input', () => { if (!$('#e-' + id).hidden) fieldOk(id, true); }));
-  $('#r-copy').addEventListener('click', async () => {
+  if (form) ['place', 'name', 'contact'].forEach(id => $('#f-' + id).addEventListener('input', () => { if (!$('#e-' + id).hidden) fieldOk(id, true); }));
+  if (form) $('#r-copy').addEventListener('click', async () => {
     const out = $('#r-copied');
     try { await navigator.clipboard.writeText(message); out.textContent = t('rCopied'); }
     catch { out.textContent = t('rCopyFail'); }
@@ -362,33 +388,43 @@
     return p.map(([x, y]) => [xa + dir * x, base + y]);
   }
   function build() {
+    if (!svg) return;
     const W = document.documentElement.clientWidth;
     const H = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
     svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     const g = W - Math.min(26, Math.max(12, W * 0.018));
     const P = [];
     const go = (x, y) => P.push([x, y]);
+    const start = y => { if (!P.length) go(g, y); };     // pages without a hero: the line comes in down the gutter
+    let heroEnd = 0, junction = 0, lp = null;
     // hero: ground line from the page edge, the logo's three houses, on to the gutter
-    const town = box($('#hero-town')), copy = box($('.hero-copy'));
-    const base = town.b - 22, s = Math.min((town.h - 30) / 238, 0.42), x0 = copy.x + 30;
-    go(0, base);
-    LOGO.forEach(([lx, ly]) => go(x0 + (lx - 198) * s, base + (ly - 518) * s));
-    // the last house runs on along the ground under the house model, on to the gutter
-    const heroEnd = P.length;
-    go(g, base);
+    if ($('#hero-town')) {
+      const town = box($('#hero-town')), copy = box($('.hero-copy'));
+      const base = town.b - 22, s = Math.min((town.h - 30) / 238, 0.42), x0 = copy.x + 30;
+      go(0, base);
+      LOGO.forEach(([lx, ly]) => go(x0 + (lx - 198) * s, base + (ly - 518) * s));
+      heroEnd = P.length;
+      go(g, base);
+    }
     // circuits: into the chosen circuit (its lap is the separate loop path, starting at this junction)
-    const lp = tracePts(CIRCUITS[current], $('#c-img'));
-    go(g, lp[0][1]); go(lp[0][0], lp[0][1]);
-    const junction = P.length;
-    go(g, lp[0][1]);
+    if (picker && CIRCUITS.length) {
+      start(box($('#circuits')).y);
+      lp = tracePts(CIRCUITS[current], $('#c-img'));
+      go(g, lp[0][1]); go(lp[0][0], lp[0][1]);
+      junction = P.length;
+      go(g, lp[0][1]);
+    }
     // landmarks: the Colosseum's ellipse drawn round the piece
+    if (lmPicker) {
     const lb = box($('#lm-piece img'));
     const cx = lb.x + lb.w / 2, cy = lb.y + lb.h / 2;
     const rx = Math.max(40, Math.min(lb.w / 2 + 26, g - 10 - cx, cx - 6)), ry = lb.h / 2 + 26;
     go(g, cy);
     for (let i = 0; i <= 120; i++) { const a = (i / 120) * Math.PI * 2; go(cx + rx * Math.cos(a), cy - ry * Math.sin(a)); }
     go(g, cy);
+    }
     // city: streets meander through the block, houses growing along them
+    if ($('#city-grid')) {
     const cg = box($('#city-grid')); const rows = 4, gap = cg.h / rows;
     const hw = Math.max(16, Math.min(34, cg.w / 14)), hh = gap * 0.42;
     for (let r = 0; r < rows; r++) {
@@ -408,10 +444,17 @@
     }
     const lastY = cg.y + gap * (rows - 1 + 0.62);
     go(g, lastY);
-    // order: down to the order button, ending in the logo's dot
-    const sb = box($('#f-submit'));
-    const ey = sb.y + sb.h / 2, ex = Math.min(sb.r + 30, g - 40);
-    go(g, ey); go(ex, ey);
+    }
+    // the end: down to the order button (or the page's closing button), ending in the logo's dot
+    const endEl = $('#f-submit') || $$('[data-line-end]').pop();
+    let ex, ey;
+    if (endEl) {
+      start(box($('main')).y);
+      const sb = box(endEl);
+      ey = sb.y + sb.h / 2; ex = Math.min(sb.r + 30, g - 40);
+      go(g, ey); go(ex, ey);
+    } else if (P.length) [ex, ey] = P.at(-1);
+    if (P.length < 2) { svg.style.display = 'none'; geo = null; return; }
     // lengths
     const L = [0]; for (let i = 1; i < P.length; i++) L.push(L[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
     const maxY = []; P.forEach((p, i) => maxY.push(Math.max(p[1], i ? maxY[i - 1] : -Infinity)));
@@ -419,14 +462,14 @@
     [dayP, nightP].forEach(p => { p.setAttribute('d', d); p.style.strokeDasharray = L.at(-1) + 1; });
     dot.setAttribute('cx', ex); dot.setAttribute('cy', ey);
     // the circuits section is night: white line there
-    const nb = box($('#circuits'));
-    for (const el of [$('#night-rect'), $('#night-hole')]) { el.setAttribute('x', 0); el.setAttribute('y', nb.y); el.setAttribute('width', W); el.setAttribute('height', nb.h); }
+    const night = $('.night'), nb = night ? box(night) : { y: 0, h: 0 };
+    for (const el of [$('#night-rect'), $('#night-hole')]) { el.setAttribute('x', 0); el.setAttribute('y', nb.y); el.setAttribute('width', night ? W : 0); el.setAttribute('height', nb.h); }
     $('#day-all').setAttribute('height', H);
-    const ld = 'M' + lp.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
+    const ld = lp ? 'M' + lp.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') : '';
     loopP.setAttribute('d', ld);
-    const ll = lp.reduce((a, p, i) => i ? a + Math.hypot(p[0] - lp[i - 1][0], p[1] - lp[i - 1][1]) : 0, 0);
+    const ll = lp ? lp.reduce((a, p, i) => i ? a + Math.hypot(p[0] - lp[i - 1][0], p[1] - lp[i - 1][1]) : 0, 0) : 0;
     loopP.style.strokeDasharray = ll + 1;
-    geo = { P, L, maxY, total: L.at(-1), heroLen: L[heroEnd - 1], junctionLen: L[junction - 1], loopLen: ll };
+    geo = { P, L, maxY, total: L.at(-1), heroLen: heroEnd ? L[heroEnd - 1] : 0, junctionLen: junction ? L[junction - 1] : Infinity, loopLen: ll };
     if (!introStart) { introStart = performance.now(); }
   }
   function drawnFor(target) {
@@ -469,7 +512,7 @@
     if (lap) relap = true;
     if (pending) return; pending = true;
     requestAnimationFrame(() => {
-      pending = false; build();
+      pending = false; build(); if (!geo) return;
       if (relap && loopShown) runLoop(); else if (!loopShown) loopP.style.strokeDashoffset = geo.loopLen + 1;
       relap = false; frame(performance.now());
     });
@@ -483,9 +526,16 @@
   /* ================= start ================= */
   $$('.lang button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
   applyLang(lang);
-  setStage(current, false);
+  if (picker) setStage(current, false);
+  // order page: a choice made on another page arrives in the URL; a quote arrives through sessionStorage
+  if (form) {
+    const qs = new URLSearchParams(location.search);
+    if (qs.get('kind')) preset(qs.get('kind'), qs.get('item'));
+    const fromQuote = qs.get('from') === 'quote' && sessionStorage.getItem('shiro-quote');
+    if (fromQuote) { $('#f-place').value = fromQuote; const n = $('#q-from'); if (n) n.hidden = false; }
+  }
   schedule();
   // the hero carries the wordmark: the bar shows only the mark while it is in view
   const bar = $('.bar');
-  if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => bar.classList.toggle('in-hero', e.isIntersecting), { rootMargin: '-80px 0px 0px 0px', threshold: 0 }).observe($('.hero .wordmark'));
+  if ($('.hero .wordmark') && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => bar.classList.toggle('in-hero', e.isIntersecting), { rootMargin: '-80px 0px 0px 0px', threshold: 0 }).observe($('.hero .wordmark'));
 })();

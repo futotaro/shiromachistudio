@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน · SHIROMACHI STUDIO 白町</title>
+<meta name="description" content="รับปริ้น 3D สำหรับงานทั่วไปและงานสถาปัตย์ ส่งไฟล์หรือเล่าไอเดียมา พร้อมโมเดลบ้านสเกล 1:100 จากไฟล์แบบ">
+<meta property="og:title" content="SHIROMACHI STUDIO 白町">
+<meta property="og:description" content="3D printing for general and architectural work. Send a file or an idea; house models at 1:100 from your drawings.">
+<meta property="og:image" content="assets/img/shiromachi-banner.png">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anuphan.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/renders/albert-park-top.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="work">
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="SHIROMACHI STUDIO">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <span class="brand-word">SHIROMACHI</span>
+  </a>
+  <nav class="nav" aria-label="หลัก" data-i18n-aria="navLabel">
+    <a href="quote.html" data-i18n="navQuote">ประเมินราคา</a>
+    <a href="architecture.html" data-i18n="navArch">งานสถาปัตย์</a>
+    <a href="work.html" data-i18n="navWork" aria-current="page">ผลงาน</a>
+  </nav>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true">TH</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-small" href="order.html" data-i18n="navOrder">สั่งทำ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="night" id="circuits" aria-labelledby="circuits-title">
+    <div class="night-inner">
+      <div class="circ-head">
+        <h1 class="eyebrow caps" data-i18n="workEyebrow">ผลงานของสตูดิโอ</h1>
+        <h2 id="circuits-title" data-i18n="circTitle">ครบ 24 สนาม ฤดูกาล 2026</h2>
+        <p data-i18n="circLead">เส้นสนามมาจากข้อมูลจริงของแต่ละสนาม รอบ ๆ คือถนน อาคาร แหล่งน้ำ พื้นที่สีเขียว และความสูงของพื้นที่จริง ใส่กรอบ 4 × 6 นิ้ว ด้านล่างเป็นการ์ดข้อมูลกระดาษ</p>
+      </div>
+      <div class="circ-body">
+        <div class="picker" role="group" aria-label="เลือกสนาม" data-i18n-aria="pickLabel" id="picker"></div>
+        <div class="facts" aria-live="polite">
+          <p class="facts-title" id="c-title">ALBERT PARK CIRCUIT</p>
+          <dl class="card-rows">
+            <div><dt>LOCATION</dt><dd id="c-loc">AUSTRALIA - MELBOURNE</dd></div>
+            <div><dt>TURNS</dt><dd id="c-turns">14</dd></div>
+            <div><dt>OPENED</dt><dd id="c-opened">1953</dd></div>
+            <div><dt>LENGTH</dt><dd id="c-km">5.278 KM</dd></div>
+          </dl>
+          <p class="parts" data-i18n="circParts">แยกชิ้น: ฐานพร้อมอาคารและภูมิประเทศ · เส้นสนาม · แหล่งน้ำ · พื้นที่สีเขียว · การ์ดข้อมูล</p>
+          <a class="btn btn-light" href="order.html?kind=circuit" id="c-order" data-i18n="circCta">สั่งทำสนามนี้</a>
+        </div>
+        <figure class="stage">
+          <img id="c-img" src="assets/renders/albert-park-top.webp" width="840" height="1260" alt="">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="landmarks" id="landmarks" aria-labelledby="lm-title">
+    <div class="lm-copy">
+      <h2 id="lm-title" data-i18n="lmTitle">แลนด์มาร์กของโลก</h2>
+      <p class="lm-name caps" id="lm-name">COLOSSEUM · ROME</p>
+      <p id="lm-lead" aria-live="polite">ชิ้นแรกของซีรีส์ โคลอสเซียมสร้างจากขนาดจริง 189 × 156 เมตร ซุ้มโค้ง 80 ช่อง ฝั่งเหนือยังเห็นกำแพงสี่ชั้นเต็ม ฝั่งใต้เห็นวงในที่พังลงจริง วางบนฐานที่มีถนน ต้นไม้ และเนินเขารอบ ๆ</p>
+      <dl class="specs">
+        <div><dt data-i18n="lmBase">ฐาน</dt><dd>72 × 72 mm</dd></div>
+        <div><dt data-i18n="lmHeight">ความสูง</dt><dd id="lm-h">20 mm</dd></div>
+        <div><dt data-i18n="lmScale">มาตราส่วน</dt><dd id="lm-scale">1 : 3,333</dd></div>
+        <div><dt data-i18n="lmParts">ชิ้นส่วน</dt><dd data-i18n="lmPartsV">ตัวอาคารแยกชิ้น วางลงหลุมบนฐาน</dd></div>
+      </dl>
+      <a class="btn" href="order.html?kind=landmark" id="lm-order" data-i18n="lmCta">สั่งทำชิ้นนี้</a>
+    </div>
+    <figure class="lm-piece" id="lm-piece">
+      <img id="lm-img" src="assets/renders/colosseum-angle.webp" width="1400" height="948" loading="lazy" alt="ชิ้นงานโคลอสเซียมบนฐาน 72 มม. กำแพงสี่ชั้นด้านหลัง วงในที่พังด้านหน้า และพื้นที่สีเขียวรอบ ๆ">
+    </figure>
+    <div class="lm-picker" id="lm-picker" role="group" aria-label="เลือกแลนด์มาร์ก" data-i18n-aria="lmPick"></div>
+  </section>
+
+  <section class="city" id="city" aria-labelledby="city-title">
+    <div class="city-copy">
+      <h2 id="city-title" data-i18n="cityTitle">เมืองของคุณ</h2>
+      <p data-i18n="cityLead">บ้านเกิด เมืองที่เคยไปเที่ยว หรือย่านที่มีความหมาย บอกสถานที่มา เราขึ้นรูปจากข้อมูลจริงให้ในแบบเดียวกันทุกชิ้น ทั้งถนน อาคาร แหล่งน้ำ พื้นที่สีเขียว และเนินเขา</p>
+      <a class="btn" href="order.html?kind=city" data-order="city" data-i18n="cityCta">ขอทำแผนที่เมือง</a>
+    </div>
+    <div class="city-grid" id="city-grid" aria-hidden="true"></div>
+  </section>
+
+  <section class="made" id="made" aria-labelledby="made-title">
+    <h2 id="made-title" data-i18n="madeTitle">แต่ละชิ้นทำอย่างไร</h2>
+    <div class="made-body">
+      <figure class="made-piece">
+        <img src="assets/renders/suzuka-exploded.webp" width="1181" height="861" loading="lazy" alt="ภาพแยกชิ้นของสนามซูซูกะ: เส้นสนาม แหล่งน้ำ พื้นที่สีเขียว และการ์ดข้อมูลยกขึ้นเหนือหลุมบนฐาน" data-i18n-alt="madeAlt">
+      </figure>
+      <ol class="steps">
+        <li><h3 data-i18n="s1t">สถานที่</h3><p data-i18n="s1">เลือกสนาม แลนด์มาร์ก หรือพิกัดที่คุณต้องการ</p></li>
+        <li><h3 data-i18n="s2t">ข้อมูลจริง</h3><p data-i18n="s2">ถนน อาคาร แหล่งน้ำ และพื้นที่สีเขียวจาก OpenStreetMap ความสูงของพื้นที่จากข้อมูลภูมิประเทศ</p></li>
+        <li><h3 data-i18n="s3t">พิมพ์แยกชิ้น</h3><p data-i18n="s3">แต่ละสีพิมพ์เป็นชิ้นของตัวเอง แล้ววางลงหลุมบนฐานพอดี ไม่ต้องทาสี</p></li>
+        <li><h3 data-i18n="s4t">ใส่กรอบ</h3><p data-i18n="s4">ประกอบ ใส่การ์ดข้อมูล แล้วใส่กรอบพร้อมตั้งโชว์</p></li>
+      </ol>
+    </div>
+    <p class="made-cta"><a class="btn" href="order.html" data-line-end data-i18n="madeCta">สั่งทำชิ้นงาน</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <div><p class="brand-word">SHIROMACHI</p><p class="caps"><span class="jp">白町</span> · GENERAL PRINTS · ARCHITECTURAL MODELS</p></div>
+  </div>
+  <div class="credits">
+    <p data-i18n-html="credMap">ข้อมูลแผนที่ © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></p>
+    <p data-i18n="credTerrain">ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)</p>
+    <p><a class="textlink" href="terms.html" data-i18n="navTerms">เงื่อนไขการรับงาน</a></p>
+    <p>© 2026 SHIROMACHI STUDIO</p>
+  </div>
+</footer>
+
+<svg class="line" id="line" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="night-clip"><rect id="night-rect" x="0" y="0" width="0" height="0"/></clipPath>
+    <mask id="day-mask" maskUnits="userSpaceOnUse"><rect id="day-all" x="0" y="0" width="100%" height="100%" fill="#fff"/><rect id="night-hole" x="0" y="0" width="0" height="0" fill="#000"/></mask>
+  </defs>
+  <path class="ln ln-day" id="ln-day" mask="url(#day-mask)"/>
+  <path class="ln ln-night" id="ln-night" clip-path="url(#night-clip)"/>
+  <path class="ln ln-loop" id="ln-loop"/>
+  <circle class="ln-dot" id="ln-dot" r="7"/>
+</svg>
+
+<script src="assets/data.js"></script>
+<script src="assets/build.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

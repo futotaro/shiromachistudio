@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>งานสถาปัตย์ · SHIROMACHI STUDIO 白町</title>
+<meta name="description" content="รับปริ้น 3D สำหรับงานทั่วไปและงานสถาปัตย์ ส่งไฟล์หรือเล่าไอเดียมา พร้อมโมเดลบ้านสเกล 1:100 จากไฟล์แบบ">
+<meta property="og:title" content="SHIROMACHI STUDIO 白町">
+<meta property="og:description" content="3D printing for general and architectural work. Send a file or an idea; house models at 1:100 from your drawings.">
+<meta property="og:image" content="assets/img/shiromachi-banner.png">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anuphan.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/renders/arch-sheet.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="arch">
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="SHIROMACHI STUDIO">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <span class="brand-word">SHIROMACHI</span>
+  </a>
+  <nav class="nav" aria-label="หลัก" data-i18n-aria="navLabel">
+    <a href="quote.html" data-i18n="navQuote">ประเมินราคา</a>
+    <a href="architecture.html" data-i18n="navArch" aria-current="page">งานสถาปัตย์</a>
+    <a href="work.html" data-i18n="navWork">ผลงาน</a>
+  </nav>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true">TH</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-small" href="order.html" data-i18n="navOrder">สั่งทำ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="arch" id="architect" aria-labelledby="arch-title">
+    <div class="arch-copy">
+      <h1 class="h2" id="arch-title" data-i18n="archTitle">งานสถาปัตย์</h1>
+      <p data-i18n="archLead">สำหรับสถาปนิกและเจ้าของบ้าน ส่งไฟล์แบบมา เราทำแผ่นแบบ A3 ที่มีแปลนทุกชั้นและรูปด้าน แล้วพิมพ์บ้านสเกล 1:100 วางลงบนแบบตรงตำแหน่ง ทั้งบ้านทั้งหลัง และแยกทีละชั้นให้เห็นห้องและเฟอร์นิเจอร์ข้างใน</p>
+      <dl class="specs">
+        <div><dt data-i18n="lmScale">มาตราส่วน</dt><dd>1 : 100</dd></div>
+        <div><dt data-i18n="archSheet">แผ่นแบบ</dt><dd data-i18n="archSheetV">A3 · แปลนทุกชั้น รูปด้าน กรอบชื่อแบบ</dd></div>
+        <div><dt data-i18n="archModels">โมเดล</dt><dd data-i18n="archModelsV">บ้านทั้งหลัง (ยกหลังคาได้) · แยกทีละชั้น</dd></div>
+        <div><dt data-i18n="archFiles">ไฟล์ที่รับ</dt><dd>IFC · SketchUp · Revit · Rhino · DWG + PDF</dd></div>
+      </dl>
+      <p class="arch-note" data-i18n="archNote">ไฟล์ 3D (IFC, OBJ, FBX) ทำได้เร็วที่สุด ถ้ามีแค่ DWG หรือ PDF เราขึ้นรูปให้ใหม่ทั้งหลัง</p>
+      <a class="btn" href="order.html?kind=architect" data-order="architect" data-i18n="archCta">ส่งแบบมาให้ดู</a>
+    </div>
+    <figure class="arch-piece">
+      <img src="assets/renders/arch-sheet.webp" width="1600" height="778" loading="lazy" alt="แผ่นแบบ A3 มีโมเดลบ้านสามชุดวางอยู่: บ้านทั้งหลังมุมซ้ายบน ชั้น 1 พร้อมเฟอร์นิเจอร์วางบนแปลนชั้น 1 และชั้น 2 วางบนแปลนชั้น 2" data-i18n-alt="archAlt">
+    </figure>
+    <ul class="arch-views">
+      <li><figure><img src="assets/renders/arch-house.webp" width="900" height="650" loading="lazy" alt="" ><figcaption data-i18n="archV1">บ้านทั้งหลัง ยกหลังคาออกได้</figcaption></figure></li>
+      <li><figure><img src="assets/renders/arch-ground.webp" width="900" height="572" loading="lazy" alt=""><figcaption data-i18n="archV2">ชั้น 1 ตั้งบนแปลน เฟอร์นิเจอร์แยกชิ้น</figcaption></figure></li>
+      <li><figure><img src="assets/renders/arch-upper.webp" width="900" height="583" loading="lazy" alt=""><figcaption data-i18n="archV3">ชั้น 2 ห้องใต้หลังคากับช่องเปิดโล่ง</figcaption></figure></li>
+    </ul>
+    <p class="arch-credit" data-i18n="archCredit">ตัวอย่างจากไฟล์ IFC สาธิต FZK-Haus ของ Karlsruhe Institute of Technology (KIT) · เฟอร์นิเจอร์จัดวางเพื่อสาธิต</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="104 256 592 290" aria-hidden="true"><path d="M128 518H198V395L255 338L310 393V518H353V350L423 280L492 348V518H534V415L585 370L635 415V518H668"/><circle cx="668" cy="518" r="16"/></svg>
+    <div><p class="brand-word">SHIROMACHI</p><p class="caps"><span class="jp">白町</span> · GENERAL PRINTS · ARCHITECTURAL MODELS</p></div>
+  </div>
+  <div class="credits">
+    <p data-i18n-html="credMap">ข้อมูลแผนที่ © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></p>
+    <p data-i18n="credTerrain">ข้อมูลความสูง: Terrain Tiles (Mapzen / AWS Open Data)</p>
+    <p><a class="textlink" href="terms.html" data-i18n="navTerms">เงื่อนไขการรับงาน</a></p>
+    <p>© 2026 SHIROMACHI STUDIO</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
